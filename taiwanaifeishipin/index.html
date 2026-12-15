@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>台湾爱妃视频_高清原创短片_剧情短视频平台</title>
+<meta name="description" content="台湾爱妃视频是专注高清原创短片的剧情短视频平台，汇聚都市情感、悬疑微剧与人文纪实内容，提供流畅播放、正版片库与创作者扶持计划。">
+<meta name="keywords" content="台湾爱妃视频,短视频,原创短片,剧情短片,高清视频">
+<meta property="og:title" content="台湾爱妃视频_高清原创短片_剧情短视频平台">
+<meta property="og:description" content="台湾爱妃视频，专注高清原创短片的剧情短视频平台，都市情感、悬疑微剧、人文纪实一站观看。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5f6b;
+  --brand-dark:#0a434c;
+  --brand-light:#1d8b99;
+  --accent:#d9793f;
+  --accent-soft:#f6e5d8;
+  --ink:#17262b;
+  --ink-soft:#4a5f66;
+  --line:#dbe6e8;
+  --bg:#f7fbfb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(15,95,107,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.32rem;letter-spacing:.5px;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{margin-left:auto;display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer}
+.nav-toggle i{display:block;height:2px;width:20px;margin:0 auto;background:var(--brand);transition:transform .25s}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.5rem 1rem 1rem;box-shadow:var(--shadow)}
+.main-nav.open{display:block}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.main-nav a{display:block;padding:.55rem .6rem;border-radius:8px;font-weight:600;color:var(--ink-soft)}
+.main-nav a:hover{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none}
+.header-search{margin-top:.6rem;display:flex;gap:.4rem}
+.header-search input{flex:1;min-width:0;padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem}
+.header-search button{padding:.55rem 1rem;border:0;border-radius:10px;background:var(--brand);color:#fff;font-weight:700;cursor:pointer}
+.header-search button:hover{background:var(--brand-light)}
+
+@media (min-width:900px){
+  .nav-toggle{display:none}
+  .main-nav{display:block;position:static;border:0;box-shadow:none;background:transparent;padding:0;margin-left:auto}
+  .main-nav ul{flex-direction:row;align-items:center;gap:.15rem}
+  .main-nav a{padding:.45rem .8rem}
+  .header-search{margin:0 0 0 .6rem}
+  .header-search input{width:170px;flex:0 0 auto}
+  .header-inner{position:relative}
+}
+
+/* Hero */
+.hero{position:relative;background:linear-gradient(140deg,#0a434c 0%,#0f5f6b 45%,#1d8b99 100%);color:#eaf6f7;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(217,121,63,.35),transparent 55%)}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1fr;gap:2rem;padding:3rem 0 3.2rem}
+.hero h1{font-size:clamp(1.7rem,5.2vw,2.9rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffc79b}
+.hero p.lead{font-size:1.02rem;color:#cfe8ea;margin:0 0 1.4rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;border:2px solid transparent;cursor:pointer;font-size:.98rem}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#e78a51;color:#fff;text-decoration:none}
+.btn-ghost{border-color:rgba(234,246,247,.6);color:#eaf6f7}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-stats{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin:2rem 0 0;padding:0}
+.hero-stats li{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.7rem .9rem}
+.hero-stats b{display:block;font-size:1.28rem;color:#ffc79b}
+.hero-stats span{font-size:.82rem;color:#c9e3e5}
+.hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.2)}
+.hero-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+@media (min-width:860px){
+  .hero-inner{grid-template-columns:1.05fr .95fr;align-items:center;padding:4.6rem 0}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+}
+
+/* Sections */
+section{padding:3.2rem 0}
+.sec-head{margin-bottom:1.8rem;max-width:52em}
+.sec-head h2{font-size:clamp(1.35rem,3.6vw,1.95rem);margin:0 0 .55rem;color:var(--brand-dark)}
+.sec-head p{margin:0;color:var(--ink-soft)}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:1fr}
+@media (min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover img{transform:scale(1.04)}
+.thumb{overflow:hidden}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--brand-dark)}
+.card-body p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);background:#e6f2f3;border-radius:999px;padding:.16rem .7rem;align-self:flex-start}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.5rem}
+.like-btn,.fav-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:.2s}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a8541f;font-weight:700}
+.fav-btn.faved{background:#e6f2f3;border-color:var(--brand-light);color:var(--brand-dark);font-weight:700}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.9rem;cursor:pointer;color:var(--ink-soft);transition:.2s}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-hint{font-size:.88rem;color:var(--ink-soft);margin:0 0 1rem;min-height:1.4em}
+
+/* Feature split */
+.split{display:grid;gap:1.6rem;grid-template-columns:1fr}
+@media (min-width:900px){.split{grid-template-columns:1fr 1fr;align-items:center}}
+.split img{border-radius:var(--radius);aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:var(--shadow)}
+.feature-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.feature-list li{padding-left:1.7rem;position:relative;color:var(--ink-soft)}
+.feature-list li::before{content:"";position:absolute;left:0;top:.62rem;width:.62rem;height:.62rem;border-radius:50%;background:var(--accent)}
+
+/* Stats band */
+.band{background:#0a434c;color:#dff0f2}
+.band .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;padding:2.4rem 0}
+.band b{display:block;font-size:clamp(1.5rem,4vw,2.1rem);color:#ffc79b}
+.band span{font-size:.9rem;color:#a9cdd1}
+@media (min-width:768px){.band .stats{grid-template-columns:repeat(4,1fr)}}
+
+/* Timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.4rem}
+.timeline li::before{content:"";position:absolute;left:-1.95rem;top:.5rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--brand-light);border:2px solid #fff}
+.timeline b{display:block;color:var(--brand-dark)}
+
+/* Article */
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.article h2{margin-top:0}
+.article p{color:var(--ink-soft)}
+.author-box{display:flex;gap:.9rem;align-items:center;margin-top:1.2rem;padding-top:1.1rem;border-top:1px dashed var(--line)}
+.author-box img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.link-btn{border:1px dashed var(--brand-light);background:#fff;border-radius:10px;padding:.42rem .9rem;font-size:.86rem;cursor:pointer;color:var(--brand-dark)}
+.link-btn:hover{background:#e6f2f3}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:#fff;border:0;padding:.95rem 1.1rem;font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q::after{content:"+";font-weight:700;color:var(--accent);font-size:1.2rem}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.95rem;margin:0}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,#e9f5f6,#fdf1e8);border:1px solid var(--line);border-radius:22px;padding:2.2rem 1.5rem;text-align:center}
+.cta h2{margin:0 0 .6rem;color:var(--brand-dark)}
+.cta p{color:var(--ink-soft);max-width:44em;margin:0 auto 1.2rem}
+
+/* Footer */
+.site-footer{background:#0a434c;color:#bcd8db;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+@media (min-width:768px){.footer-grid{grid-template-columns:1.6fr 1fr 1fr}}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.site-footer a{color:#bcd8db}
+.site-footer a:hover{color:#ffc79b}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);z-index:80}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+.hidden{display:none !important}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">台湾爱妃<span>视频</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#works">精选片单</a></li>
+        <li><a href="#series">剧集专栏</a></li>
+        <li><a href="#tech">播放体验</a></li>
+        <li><a href="#news">动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+      <div class="header-search">
+        <input type="search" id="siteSearch" placeholder="搜索片名或题材" aria-label="搜索台湾爱妃视频内容">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Original Short Drama</span>
+        <h1 id="heroTitle">台湾爱妃视频：以<em>高清原创短片</em>记录城市里每一段真实情绪</h1>
+        <p class="lead">台湾爱妃视频是一个专注剧情短片的原创视频平台。我们把镜头对准都市情感、悬疑微剧与人文纪实三条主线，以电影化的画面语言和克制的叙事节奏，把三五分钟的故事讲得完整、有温度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#series">了解剧集专栏</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>1,860+</b><span>原创短片与微剧</span></li>
+          <li><b>320 位</b><span>合作创作者</span></li>
+          <li><b>4K</b><span>最高播放清晰度</span></li>
+          <li><b>97.6%</b><span>播放流畅率</span></li>
+        </ul>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="台湾爱妃视频片场中摄像机对准演员的拍摄现场" loading="eager" width="1000" height="625">
+      </figure>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Featured</span>
+        <h2 id="worksTitle">台湾爱妃视频精选片单</h2>
+        <p>每一部作品都经过题材、摄影与声音三条线的联合评审。你可以按类型筛选，也可以直接输入关键词定位想看的片子。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按类型筛选片单">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="emotion" type="button">都市情感</button>
+        <button class="chip" data-cat="suspense" type="button">悬疑微剧</button>
+        <button class="chip" data-cat="doc" type="button">人文纪实</button>
+        <button class="chip" data-cat="youth" type="button">青春成长</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">当前共 8 部作品，点击上方标签可快速筛选。</p>
+
+      <div class="grid three" id="workGrid">
+
+        <article class="card" data-cat="emotion" data-title="潮线以北的黄昏">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="潮线以北的黄昏中两位主角面对海边晚霞交谈的画面" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">都市情感</span>
+            <h3>潮线以北的黄昏</h3>
+            <p>搬到港边的第七天，她把旧信放进抽屉，决定与二十年前的自己谈一次。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="286">赞 286</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suspense" data-title="第三节车厢的空位">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=700&q=70" alt="第三节课车厢空位中列车夜行时窗外的灯光与座位" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">悬疑微剧</span>
+            <h3>第三节课车厢的空位</h3>
+            <p>末班车上，一个无人认领的座位，牵出五段彼此矛盾的证词。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="413">赞 413</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="夜间摄影棚的手艺人">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="夜间摄影棚的手艺人中布光师调整灯架的工作特写" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">人文纪实</span>
+            <h3>夜间摄影棚的手艺人</h3>
+            <p>他做了二十八年布光师，把光当作最安静的台词，也把家安在影棚隔壁。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="198">赞 198</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="youth" data-title="把夏天拍成一条长镜头">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=70" alt="把夏天拍成一条长镜头中一群年轻人在街头举起摄影机" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">青春成长</span>
+            <h3>把夏天拍成一条长镜头</h3>
+            <p>四个高三生用一台二手相机，记录了一次并不成功的毕业创作，以及之后的和解。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="352">赞 352</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="emotion" data-title="雨天不点咖啡的客人">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="雨天不点咖啡的客人中咖啡馆窗边独自坐着的人影" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">都市情感</span>
+            <h3>雨天不点咖啡的客人</h3>
+            <p>连续十四个雨天，他都坐同一张桌子，只点一杯温水，只为等一句还没说出口的道歉。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="241">赞 241</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suspense" data-title="二手相机里的第七分钟">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=700&q=70" alt="二手相机里的第七分钟中旧式相机和一卷待冲印的胶片" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">悬疑微剧</span>
+            <h3>二手相机里的第七分钟</h3>
+            <p>买来的旧相机里存着一段没人认领的影像，时间戳停在七分钟处。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="467">赞 467</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="老街放映声">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="老街放映声中老式放映机向幕布投出光束" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">人文纪实</span>
+            <h3>老街放映声</h3>
+            <p>一间只剩三十七个座位的老戏院，仍在每周三晚上放一场没有片名的电影。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="176">赞 176</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="youth" data-title="毕业前最后一次开机">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=700&q=70" alt="毕业前最后一次开机中摄影机与写满场记的记事本" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">青春成长</span>
+            <h3>毕业前最后一次开机</h3>
+            <p>拍摄计划被雨打乱了三次，他们最后决定把意外剪进正片。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="305">赞 305</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="series" aria-labelledby="seriesTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">Series</span>
+          <h2 id="seriesTitle">台湾爱妃视频的剧集专栏</h2>
+          <p>剧集专栏以“短而完整”为标准，每季推出三到五部连续微剧，每集三至八分钟，主线清晰、结尾有余味。台湾爱妃视频更在意观众是否能在通勤的两站路之间看完一个有始有终的故事，而不是被无限延长地追更。</p>
+          <p>专栏下设“城市切片”“身份谜题”“手艺人”三个方向：前者关注都市生活里的微小转折，中段以信息差推动悬疑，结尾部分则回到最朴素的劳动现场。所有作品在上线前须完成两轮内部放映与一轮观众噪测试，脚本、镜头与配乐的修改意见全部公开留档。</p>
+          <ul class="feature-list">
+            <li>每季主题统一，片头片尾保持一致的视觉语言。</li>
+            <li>单集独立成篇，顺序观看或跳看都不影响理解。</li>
+            <li>提供中文字幕与听障字幕两条轨道，支持倍速与回放。</li>
+            <li>创作者可在剧集结束后参与线上问答，回应观众提问。</li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=900&q=70" alt="台湾爱妃视频剧集专栏中的剪辑工作台与双屏监视器" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-label="平台数据概览">
+    <div class="wrap">
+      <div class="stats">
+        <div><b>1,860+</b><span>已上线短片与微剧</span></div>
+        <div><b>320</b><span>签约与入驻创作者</span></div>
+        <div><b>4,200 万</b><span>累计播放次数</span></div>
+        <div><b>14 项</b><span>年度短片奖项入围</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tech" aria-labelledby="techTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Playback</span>
+        <h2 id="techTitle">观看体验与播放技术</h2>
+        <p>台湾爱妃视频把技术投入放在观众真正感知得到的地方：起播速度、切换清晰度时的画面连续性，以及弱网环境下的自动降级策略。</p>
+      </div>
+      <div class="grid three">
+        <article class="card">
+          <div class="card-body">
+            <h3>自适应码流</h3>
+            <p>播放器按当前带宽自动在 360P 至 4K 之间切换，切换点落在关键帧，画面不闪烁、声音不断帧，弱网时优先保住音频。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>首帧预热</h3>
+            <p>片单页会为每部作品预取前两秒关键帧数据，点击后平均起播时间控制在 0.6 秒以内，滚动浏览时几乎感受不到加载。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>内容分级提示</h3>
+            <p>每部作品标注适看范围与内容提示，播放前给出简短说明，家长可通过账号设置开启青少年观影模式。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2 id="newsTitle">平台动态与创作者计划</h2>
+        <p>台湾爱妃视频按月发布片库更新与扶持计划进展，欢迎独立导演、摄影与声音工作者投稿。</p>
+      </div>
+      <div class="grid">
+        <article class="article">
+          <h2>2026 年冬季片库更新</h2>
+          <p>本季台湾爱妃视频新增 46 部原创短片，其中都市情感 18 部、悬疑微剧 14 部、人文纪实 9 部、青春成长 5 部。悬疑方向继续围绕“信息差”展开，多部作品采用单一场景与长镜头结构，试图证明小体量同样可以承载完整的悬疑节奏。</p>
+          <p>片库同时上线两条新功能：一是按“时长”筛选，观众可只看五分钟以内的作品；二是“演职人员”条目，点开即可看到摄影、剪辑、声音与配乐名单，让幕后工作在片单页中被看见。</p>
+          <div class="author-box">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=70" alt="台湾爱妃视频内容编辑林以宁的头像照片" loading="lazy" width="160" height="160">
+            <div>
+              <strong>林以宁</strong>
+              <div style="font-size:.86rem;color:var(--ink-soft)">内容编辑部 · 2026 年 12 月 3 日</div>
+            </div>
+            <button class="link-btn" type="button" id="copyLink" style="margin-left:auto">复制本页链接</button>
+          </div>
+        </article>
+
+        <article class="article">
+          <h2>创作者扶持计划第三期启动</h2>
+          <p>扶持计划面向尚未签约的独立创作者，开放“短片孵化”与“剧本工坊”两个入口。入选者可获得拍摄场地支持、器材租赁折扣与一次一对一的剪辑顾问服务；完成作品后由台湾爱妃视频负责发行与字幕制作，收益按约定比例分成。</p>
+          <p>第三期共设 60 个名额，流程为：线上投稿、剧本复审、内部放映、定档上线。投稿请准备故事梗概、分镜草稿与参考片段，篇幅不限，但希望看到你对“为什么拍这个故事”的清楚回答。</p>
+          <ol class="timeline" style="margin-top:1rem">
+            <li><b>2026 年 12 月 10 日</b>投稿通道开启</li>
+            <li><b>2027 年 1 月 8 日</b>剧本复审名单公布</li>
+            <li><b>2027 年 1 月 20 日</b>内部放映与反馈</li>
+            <li><b>2027 年 3 月</b>首轮作品上线</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于台湾爱妃视频的观看、投稿与账号设置，这里整理了观众最常问到的几个问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">台湾爱妃视频的短片时长一般是多少？</button>
+          <p class="faq-a">绝大多数作品在 3 至 8 分钟之间，剧集专栏中的单集也控制在这个区间。这样做的原因是希望观众能在通勤、午休或等待的碎片时间里看完一个完整的故事。</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何让喜欢的作品出现在我的收藏里？</button>
+          <p class="faq-a">在片单卡片下方点击“收藏”按钮即可切换收藏状态，按钮会变为已收藏样式。收藏记录保存在当前浏览器中，不需要登录账号也能使用。</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">投稿需要具备哪些材料？</button>
+          <p class="faq-a">建议准备故事梗概、分镜草稿、参考片段与一份简短的创作说明。器材与画质不是唯一门槛，编辑部更关注叙事是否完整、人物动机是否成立。</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">播放卡顿怎么办？</button>
+          <p class="faq-a">播放器会自动降低清晰度以维持流畅，你也可以手动选择较低码率。若仍然卡顿，建议检查网络连接或切换到稳定的无线网络后重新播放。</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">平台上内容是否适合青少年观看？</button>
+          <p class="faq-a">每部作品都标注了适看范围与内容提示。你可以在账号设置中开启青少年观影模式，系统会优先展示适合该模式的内容并隐藏相关提示标签。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">把你的故事，放进台湾爱妃视频的片单</h2>
+        <p>无论是一部五分钟的都市短片，还是一整个季度的微剧企划，只要人物成立、节奏诚实，我们都愿意给它一个位置。欢迎导演、摄影与声音创作者加入这场关于短片的长期实验。</p>
+        <a class="btn btn-primary" href="#news">查看投稿入口</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>台湾爱妃视频</h4>
+      <p style="margin:0;color:#a9cdd1;font-size:.92rem">专注高清原创短片与剧情微剧的在线观看平台，以克制的叙事记录城市里真实的情绪与劳动。台湾爱妃视频坚持正版片库与创作者署名，让每一部小体量作品被认真对待。</p>
+    </div>
+    <div>
+      <h4>浏览</h4>
+      <ul>
+        <li><a href="#works">精选片单</a></li>
+        <li><a href="#series">剧集专栏</a></li>
+        <li><a href="#tech">播放体验</a></li>
+        <li><a href="#news">平台动态</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>帮助</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">创作者投稿</a></li>
+        <li><a href="#top">返回顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 台湾爱妃视频 · 保留所有权利</span>
+    <span>内容适用于休闲娱乐，请合理安排观看时间</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"台湾爱妃视频",
+      "url":"https://www.example.com/",
+      "description":"台湾爱妃视频是专注高清原创短片与剧情微剧的在线观看平台。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.example.com/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"台湾爱妃视频",
+      "url":"https://www.example.com/",
+      "description":"台湾爱妃视频原创短片平台，聚合都市情感、悬疑微剧与人文纪实内容。",
+      "foundingDate":"2019-05-01"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click',function(){
+      var open=mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    mainNav.addEventListener('click',function(e){
+      if(e.target.tagName==='A' && window.innerWidth<900){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* Filter chips */
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var hint=document.getElementById('searchHint');
+  var activeCat='all';
+  var keyword='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(activeCat==='all'||card.getAttribute('data-cat')===activeCat);
+      var kwOk=!keyword||card.getAttribute('data-title').toLowerCase().indexOf(keyword)>-1;
+      var show=catOk&&kwOk;
+      card.classList.toggle('hidden',!show);
+      if(show) visible++;
+    });
+    if(keyword){
+      hint.textContent=visible?('找到 '+visible+' 部与“'+keyword+'”相关的作品。'):('没有找到与“'+keyword+'”相关的作品，试试其他关键词。');
+    }else{
+      hint.textContent='当前共 '+visible+' 部作品，点击上方标签可快速筛选。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    keyword=(searchInput.value||'').trim().toLowerCase();
+    applyFilter();
+    if(keyword){
+      document.getElementById('works').scrollIntoView({behavior:'smooth'});
+      showToast('已按关键词筛选片单');
+    }
+  }
+  if(searchBtn) searchBtn.addEventListener('click',doSearch);
+  if(searchInput){
+    searchInput.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); doSearch(); } });
+  }
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n-=1;
+        btn.textContent='赞 '+n;
+        btn.setAttribute('data-count',n);
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        n+=1;
+        btn.textContent='赞 '+n;
+        btn.setAttribute('data-count',n);
+        showToast('已点赞这部短片');
+      }
+    });
+  });
+
+  /* Favorites */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.textContent='收藏';
+        showToast('已从收藏中移除');
+      }else{
+        btn.classList.add('faved');
+        btn.textContent='已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* Copy link */
+  var copyBtn=document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+      }else{
+        var el=document.createElement('textarea');
+        el.value=url;document.body.appendChild(el);el.select();
+        try{document.execCommand('copy');showToast('页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏');}
+        document.body.removeChild(el);
+      }
+    });
+  }
+
+  /* FAQ */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+    q.setAttribute('aria-expanded','false');
+  });
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
